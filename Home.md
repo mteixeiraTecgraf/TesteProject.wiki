@@ -32,7 +32,7 @@ O software utiliza processamento em CPU, podendo ser mais lento que aplicações
 
 ***
 
-### Cenário Positivo 1 (i.e. cenário que dá certo)Cenário 1: Adição de Nova Entidade
+### Cenário 1: Adição de Nova Entidade
 
 João, um estudante de computação gráfica, está desenvolvendo um projeto de modelagem 3D para seu curso e quer adicionar uma nova entidade à sua cena, composta por formas geométricas e materiais personalizados. Ele abre o software e usa a interface de modelagem para criar uma nova entidade. João escolhe um cubo como forma base e aplica um material metálico com textura personalizada. Após configurar as propriedades da entidade, João clica em "Carregar". A nova entidade é renderizada perfeitamente na cena, com as propriedades definidas por João, mostrando que o sistema é flexível e suporta a adição de novas entidades sem problemas.
 
@@ -53,14 +53,14 @@ João cria cenas complexas com muitos detalhes, está trabalhando em uma cena de
 ## Documentação Técnica do Projeto
 
 Esta seção da Wiki se destina a pessoas que queiram reutilizar, total ou parcialmente, o seu programa. Portanto, ofereça todas as informações necessárias. Os três itens a seguir são os mais utilizados. Escolha com o(a) orientador(a) do projeto quais destes itens devem ser incluídos. Para cada item incluído, crie uma seção específica.
-- Especificação de requisitos funcionais e não-funcionais do sotware
-- Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relevante do software
-- Descrição ou modelo funcional do software
-- Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
+- [ ] TODO Descrição ou modelo de arquitetura, dados, semântica ou outra dimensão relevante do software 
+- [ ] TODO Descrição ou modelo funcional do software
+- [ ] TODO Sobre o código (detalhes da linguagem ou da técnica de programação utilizada, da estratégia de comentários em linha, das diretivas de compilação, se houver, etc.)
 
-![alt text](docs/diagrams/classDiagram.png)
+![classDiagram](https://github.com/mteixeiraTecgraf/TesteProject/assets/104939740/3813446e-6eef-4eed-8094-56da4d57d08b)
 
-
+- [ ] TODO Escrever sobre o Modelo de Exemplo
+- [ ] TODO especificar cada dado do modelo
 ```yaml
 CONFIG:
   scene_name: "Example Scene"
@@ -211,6 +211,7 @@ SCENE:
 
 ## Manual de Utilização para Usuários Contemplados
 
+- [ ] TODO Escrever sobre o Manual de Utilização
 > O manual de utilização deve ser elaborado **para todos os tipos de usuários contemplados**. Deve também ser consistente com todo o restante do conteúdo da Wiki, o que inclui descrição, cenários e documentação técnica.
 
 O formato mais prático para a elaboração de um manual de uso é seguir a estrutura sugerida a seguir, **para cada tarefa que o usuário pode realizar (o que envolve usar várias funções) e para cada função básica que o programa oferece**:
