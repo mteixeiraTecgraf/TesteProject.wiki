@@ -246,3 +246,8 @@ O formato mais prático para a elaboração de um manual de uso é seguir a estr
 >>> Repita a estrutura do Guia acima para cada tarefa e função básica.
 
 ```
+
+
+## Observação
+- Este Projeto foi inicialmente desenvolvido como parte da disciplina de Fundamentos a Computação Gráfica do Curso de Mestrado em Ciencia da Computação da PUC-RIO
+- Esta documentação foi atualizada como parte da disciplina de Projeto Final de Programação do Curso de Mestrado em Ciencia da Computação da PUC-RIO
